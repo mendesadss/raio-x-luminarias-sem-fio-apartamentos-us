@@ -1,0 +1,1861 @@
+{
+  "_gerado_por": "raio-x-nova/build-json.mjs · esquema v2",
+  "_nota": "ARQUIVO GERADO. Não editar à mão: a próxima consolidação sobrescreve. O que muda, muda no conteudo.mjs do nicho.",
+  "marca": {
+    "nome": "Halora Home",
+    "pais": "US",
+    "moeda": "USD",
+    "idioma": "en",
+    "paleta": {
+      "bg": "#171916",
+      "bg2": "#171916",
+      "primary": "#171916",
+      "accent": "#F2EBDD",
+      "ink": "#7C846F",
+      "good": "#7C846F",
+      "line": "#171916"
+    },
+    "fontes": {
+      "titulo": {
+        "nome": "Cormorant Garamond",
+        "handle": "cormorant_garamond_n6"
+      },
+      "corpo": {
+        "nome": "Inter",
+        "handle": "inter_n4"
+      }
+    },
+    "logo": "",
+    "announcement": ""
+  },
+  "tema": {
+    "settings": {}
+  },
+  "colecoes": [
+    {
+      "handle": "shop-lamps",
+      "titulo": "Shop lamps",
+      "descricao_html": "<p>todas as ofertas de luminaria sem fio.</p>",
+      "_papel": "Colecao principal",
+      "_regra": "todas as ofertas de luminaria sem fio"
+    }
+  ],
+  "produtos": [
+    {
+      "handle": "halo-cordless-lamp",
+      "titulo": "Halo Cordless Lamp",
+      "tipo": "Home decor and lighting",
+      "tags": [
+        "downsell"
+      ],
+      "colecao": "shop-lamps",
+      "preco": "89.95",
+      "de": null,
+      "sku": "HCL-01",
+      "status": "active",
+      "descricao_html": "<p>Metal body, touch dimming, three light temperatures and a rechargeable 5200mAh battery.</p>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "CORDLESS LIGHT",
+        "lede": "Warm light without the wire.",
+        "proof": "",
+        "season": "SINGLE"
+      },
+      "imagens_origem": null,
+      "imagens": [],
+      "fornecedor_url": "https://www.aliexpress.com/item/1005006011597571.html",
+      "base_fornecedor": "5200mAh IP54 cordless touch table lamp",
+      "custo_cotado": 33.1,
+      "papel": "downsell"
+    },
+    {
+      "handle": "halo-duo",
+      "titulo": "Halo Duo",
+      "tipo": "Home decor and lighting",
+      "tags": [
+        "heroi"
+      ],
+      "colecao": "shop-lamps",
+      "preco": "149.00",
+      "de": null,
+      "sku": "HD-02",
+      "status": "active",
+      "descricao_html": "<p>A matched pair for bedside tables, dining or two dark corners.</p>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "MOST POPULAR",
+        "lede": "Two lights, one balanced room.",
+        "proof": "",
+        "season": "CORE"
+      },
+      "imagens_origem": null,
+      "imagens": [],
+      "fornecedor_url": "https://www.aliexpress.com/item/1005006011597571.html",
+      "base_fornecedor": "2x hero lamp",
+      "custo_cotado": 66.2,
+      "papel": "heroi"
+    },
+    {
+      "handle": "halo-outdoor-pair",
+      "titulo": "Halo Outdoor Pair",
+      "tipo": "Home decor and lighting",
+      "tags": [
+        "catalogo"
+      ],
+      "colecao": "shop-lamps",
+      "preco": "159.00",
+      "de": null,
+      "sku": "HOP-03",
+      "status": "active",
+      "descricao_html": "<p>The same rechargeable lamp in a paired offer for balcony and patio tables.</p>",
+      "seo_titulo": "",
+      "seo_descricao": "",
+      "pdp": {
+        "eyebrow": "INDOOR TO OUTDOOR",
+        "lede": "Bring the table glow outside.",
+        "proof": "",
+        "season": "ADJACENT"
+      },
+      "imagens_origem": null,
+      "imagens": [],
+      "fornecedor_url": "https://www.aliexpress.com/item/1005006011597571.html",
+      "base_fornecedor": "2x IP54 lamp",
+      "custo_cotado": 66.2,
+      "papel": "catalogo"
+    }
+  ],
+  "addons": [],
+  "paginas": [
+    {
+      "handle": "contact",
+      "titulo": "Contact",
+      "corpo_html": ""
+    },
+    {
+      "handle": "shipping-policy",
+      "titulo": "Shipping Policy",
+      "corpo_html": ""
+    },
+    {
+      "handle": "refund-policy",
+      "titulo": "Refund Policy",
+      "corpo_html": ""
+    },
+    {
+      "handle": "privacy-policy",
+      "titulo": "Privacy Policy",
+      "corpo_html": ""
+    },
+    {
+      "handle": "terms-of-service",
+      "titulo": "Terms of Service",
+      "corpo_html": ""
+    },
+    {
+      "handle": "our-story",
+      "titulo": "Our Story",
+      "corpo_html": "",
+      "template_suffix": "our-story"
+    }
+  ],
+  "menu": [
+    {
+      "tipo": "frontpage",
+      "titulo": "Home"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Shop lamps",
+      "handle": "shop-lamps"
+    }
+  ],
+  "bump_pdp": {
+    "handle": null,
+    "obrigatorio": false
+  },
+  "identidade_visual": {
+    "logos": [
+      {
+        "tipo": "wordmark",
+        "descricao": "Halora Home wordmark · Cabecalho, embalagem e e-mail",
+        "prompt": "Refined wordmark reading HALORA HOME, high-contrast editorial serif inspired by warm residential lighting, custom H crossbar suggesting a horizon of light, charcoal #171916, horizontal lockup, transparent background, flat vector, precise kerning, no lamp icon, no gradient, no mockup."
+      },
+      {
+        "tipo": "icone_perfil",
+        "descricao": "Halo icon · Avatar e favicon legivel a 32px",
+        "prompt": "Minimal circular halo symbol built from one amber ring and one charcoal vertical stem, centered on warm ivory, bold geometry, large negative space, flat vector, no letters, no gradient, readable at 32 pixels."
+      },
+      {
+        "tipo": "capa_facebook",
+        "descricao": "Facebook cover · Capa social com safe area central",
+        "prompt": "Wide real apartment at dusk with two identical cordless lamps creating balanced pools of warm light on opposite sides of a compact room. No people, no visible cables, product on outer thirds, center kept visually quiet for mobile avatar overlap. Full-frame photography, natural textures, no text, no logos. Attach Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp."
+      }
+    ]
+  },
+  "imagens_pdp": {
+    "fonte": "raio-x-nova · posições declaradas no conteudo.mjs do nicho, ancoradas por papel (mapear-referencia.mjs)",
+    "sequencia": [
+      {
+        "posicao": 0,
+        "tipo": "banner_home",
+        "status": "nova",
+        "formato": "banner_desktop",
+        "produto_handle": "halo-duo",
+        "descricao": "Hero desktop, balanced room",
+        "referencia_cena_arquivo": null,
+        "prompt": "CONTEXTO: Hero desktop, balanced room, galeria de PDP da marca Halora Home. Topo da home. Copy HTML ocupa o terco esquerdo.\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 16:9, 2400x1350\n\nWide 16:9 real compact apartment living-dining room at blue hour. Two exact cordless lamps on the right half create balanced warm pools of light, one on a dining table and one on a low console. Left 38% is a clean, darker wall with subtle texture reserved for HTML headline and CTA. No person, no repeated scene from PDP, no visible cords, no text inside image. Use the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind. Attach Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp for residential scale and Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg for product shape."
+      },
+      {
+        "posicao": 0,
+        "tipo": "banner_home",
+        "status": "nova",
+        "formato": "banner_mobile",
+        "produto_handle": "halo-duo",
+        "descricao": "Hero mobile, coordinated pair",
+        "referencia_cena_arquivo": null,
+        "prompt": "CONTEXTO: Hero mobile, coordinated pair, galeria de PDP da marca Halora Home. Topo mobile, composicao dedicada e nao corte do desktop.\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 4:5, 1638x2048\n\nVertical 4:5 compact apartment scene at dusk. Two exact cordless lamps occupy the lower-middle safe zone on two nearby surfaces, both completely visible and bright at thumbnail scale. Upper 32% is a calm charcoal wall reserved for HTML headline. No people, no crop of the desktop frame, no visible cables, no text inside image. Use the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind. Attach Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp and Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg."
+      },
+      {
+        "posicao": 0,
+        "tipo": "banner_home",
+        "status": "nova",
+        "formato": "banner_desktop",
+        "produto_handle": "halo-duo",
+        "descricao": "Why a pair",
+        "referencia_cena_arquivo": null,
+        "prompt": "CONTEXTO: Why a pair, galeria de PDP da marca Halora Home. Bloco de oferta abaixo da dobra.\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 3:2, 2048x1365\n\nEditorial room photograph showing two matching points of warm light visually balancing a narrow apartment bedroom. No person, no symmetry so perfect that it feels rendered, real linen and wall texture, room attainable rather than luxury hotel, clean right edge for HTML copy. Use the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Pair packshot, lit and unlit",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg",
+        "referencia_papel": "packshot",
+        "referencia_porque": "Wooj 01 and 11 establish the clean neutral packshot, material detail and lit-versus-unlit logic.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Pair packshot, lit and unlit, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What exactly arrives?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Pair packshot, lit and unlit, image 1 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg.\nREFERENCE ROLE: packshot. Wooj 01 and 11 establish the clean neutral packshot, material detail and lit-versus-unlit logic.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Two identical cordless table lamps shown frontally on one seamless warm-ivory surface, left lamp switched on and right lamp switched off so the true finish remains visible. Both at identical scale, perfectly upright, bases aligned, products occupy 72% of frame height, at least 60% clean background, soft top-left studio key and one coherent contact shadow per base.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Balanced apartment hero",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Popular 01 proves residential scale and multiple-unit logic; the new composition removes the intrusive arm and makes the pair the mechanism.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Balanced apartment hero, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Why is the pair better than one?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Balanced apartment hero, image 2 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Popular 01 proves residential scale and multiple-unit logic; the new composition removes the intrusive arm and makes the pair the mechanism.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Compact real apartment living-dining room at blue hour. Two lamps create matching pools of warm light on opposite sides of one low console, visually balancing the room. No person, no visible power cables, no impossible floating objects. Wide enough to show both dark corners becoming useful, close enough that both products remain unmistakable.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "One versus two, fixed-camera transformation",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "referencia_papel": "ganho",
+        "referencia_porque": "Luceko 03 is the only measured before-and-after; reproduce the fixed-scene clarity without baked-in text or exaggerated exposure.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: One versus two, fixed-camera transformation, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What changes when I use the pair?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: One versus two, fixed-camera transformation, image 3 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png.\nREFERENCE ROLE: ganho. Luceko 03 is the only measured before-and-after; reproduce the fixed-scene clarity without baked-in text or exaggerated exposure.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Honest split scene photographed from one locked camera position. Left half: the same small room with one lamp and one visibly dark side. Right half: the same room with two matching lamps and balanced warm light. Furniture, exposure and camera do not change; only the second lamp and resulting light distribution change. Leave a clean horizontal band for optional HTML overlay outside the image.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Touch dimming interaction",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "referencia_papel": "prova",
+        "referencia_porque": "Vykker 05 proves stability through a hand interaction; adapt it to touch control with a simpler, anatomically safe crop.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Touch dimming interaction, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How is it controlled?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Touch dimming interaction, image 4 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png.\nREFERENCE ROLE: prova. Vykker 05 proves stability through a hand interaction; adapt it to touch control with a simpler, anatomically safe crop.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Tight 85mm close-up of one real adult hand touching the top control surface while the lamp sits stable on a walnut bedside table. Show one clean fingertip contact, realistic skin pores, correct five-finger anatomy, base fully touching the table, soft warm emission and USB-C cable absent. Crop excludes face and prevents repeated-person fatigue.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Three light temperatures",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "referencia_papel": "ganho",
+        "referencia_porque": "Luceko 05 measures the three-state idea, but this version removes marketplace graphics and preserves a truthful fixed scene.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Three light temperatures, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Can the mood change?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Three light temperatures, image 5 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png.\nREFERENCE ROLE: ganho. Luceko 05 measures the three-state idea, but this version removes marketplace graphics and preserves a truthful fixed scene.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three-panel photographic comparison of the same lamp, same camera, same bedside table and same exposure. Panel one warm light, panel two neutral light, panel three cool light. The lamp geometry, room and props remain pixel-consistent; only the emitted color temperature changes. No labels inside the image and no fake Kelvin values.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Symmetrical bedside pair",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Popular 10 proves bedside relevance; Wooj supplies the restrained editorial finish.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Symmetrical bedside pair, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Does it work in a small bedroom?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Symmetrical bedside pair, image 6 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Popular 10 proves bedside relevance; Wooj supplies the restrained editorial finish.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Small apartment bedroom, two narrow nightstands, one lamp on each side, both switched on at matching brightness. No person, no face, no cables, soft linen bedding, real wall texture, evening exposure, camera centered at mattress height. The room should look attainable, not a luxury hotel suite.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Dining pair with a distinct couple",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Lights Stockholm 07 and Restaurant 09 show the pair at dinner; this version brings it into a believable apartment and uses a unique cast.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Dining pair with a distinct couple, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How does it feel during dinner?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Dining pair with a distinct couple, image 7 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Lights Stockholm 07 and Restaurant 09 show the pair at dinner; this version brings it into a believable apartment and uses a unique cast.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Two adults aged 30 to 45 seated at a compact four-seat apartment dining table, photographed in three-quarter profile from behind, neither looking at camera. Two lamps placed symmetrically along the table create two visible pools of warm light. Natural hands, ordinary dinnerware, uncluttered scene, no stock-photo smiles. These people appear nowhere else in the campaign.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "True scale in hands",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png",
+        "referencia_papel": "escala",
+        "referencia_porque": "Vykker 10 gives the clearest human scale; this version supports the base correctly instead of carrying by the shade.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: True scale in hands, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How large and portable is one lamp?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: True scale in hands, image 8 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png.\nREFERENCE ROLE: escala. Vykker 10 gives the clearest human scale; this version supports the base correctly instead of carrying by the shade.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Different adult from the dining image, torso only, holding one lamp upright with both hands against a neutral apartment wall. One hand supports the weighted base, the other steadies the stem. Product remains geometrically exact and occupies 65% of frame height. Natural pores, correct fingers, no face, no jewelry, no text.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Metal, diffuser and touch macro",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "referencia_papel": "macro",
+        "referencia_porque": "Restaurant 08 is the strongest measured macro; expand it to the three high-risk quality points absent across the benchmark.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Metal, diffuser and touch macro, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Does the finish justify the price?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Metal, diffuser and touch macro, image 9 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp.\nREFERENCE ROLE: macro. Restaurant 08 is the strongest measured macro; expand it to the three high-risk quality points absent across the benchmark.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Extreme 85mm macro triptych without borders: brushed metal stem and joint, edge of the diffuser while lit, and touch surface with subtle fingerprint texture. Real micro-scratches and manufacturing tolerances, controlled specular highlight, shallow depth of field, no plastic smoothing.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Duo box contents",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp",
+        "referencia_papel": "conteudo_caixa",
+        "referencia_porque": "Luceko 07 is the only measured content-of-box image; preserve its clarity and remove all unverified text.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Duo box contents, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What comes with the pack?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Duo box contents, image 10 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp.\nREFERENCE ROLE: conteudo_caixa. Luceko 07 is the only measured content-of-box image; preserve its clarity and remove all unverified text.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Top-down flat lay on warm ivory: two identical lamps, two USB-C charging cables, two plain instruction booklets and the real packaging components only if confirmed by the supplier. Arrange in a strict grid with generous spacing and correct scale. Do not invent adapters, bulbs, remotes, certifications or printed packaging copy.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Cordless placement comparison",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg",
+        "referencia_papel": "comparativo",
+        "referencia_porque": "Wooj 09 proves multi-product comparison; Vykker 05 provides the stability cue. The comparison names categories, never brands.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Cordless placement comparison, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Why not use a traditional wired lamp?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Cordless placement comparison, image 11 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg.\nREFERENCE ROLE: comparativo. Wooj 09 proves multi-product comparison; Vykker 05 provides the stability cue. The comparison names categories, never brands.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three-column visual comparison photographed honestly: left, a traditional wired lamp with a visible cord limiting placement; center, a cheap lightweight rechargeable lamp with unstable narrow base; right, the exact Halo lamp placed freely with a stable weighted base. Same neutral surface, same exposure, equal styling quality, no competitor logos, no text, no staged damage.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 12,
+        "tipo": "produto",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Focused desk light",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Lights Stockholm 09 establishes task-light context; remove its artificial book typography and retain the layered-light idea.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Focused desk light, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Can it move with my workspace?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Focused desk light, image 12 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Lights Stockholm 09 establishes task-light context; remove its artificial book typography and retain the layered-light idea.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Real compact home office at dusk, one lamp lighting a notebook and keyboard while the second lamp softly lights a shelf behind. No person, no fake book titles, no visible cable, realistic screen reflections, product remains readable at thumbnail size.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 13,
+        "tipo": "produto",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Protected balcony evening",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Creative 04 and Restaurant 12 show outdoor/hospitality use; this version stays within a protected residential condition until certification is confirmed.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Protected balcony evening, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Can I move it outside?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Protected balcony evening, image 13 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Creative 04 and Restaurant 12 show outdoor/hospitality use; this version stays within a protected residential condition until certification is confirmed.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Protected covered apartment balcony at dusk, two lamps on a small table, dry surface, no rain and no claim of waterproofing. City background softly out of focus, one chair slightly pulled back, realistic wind-free plants, warm pools of light clearly visible.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 14,
+        "tipo": "produto",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Weighted-base stability proof",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "referencia_papel": "prova",
+        "referencia_porque": "Vykker 05 directly proves a weighted base. Use the same proof logic only after sample weight is verified.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Weighted-base stability proof, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Will it tip over easily?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Weighted-base stability proof, image 14 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png.\nREFERENCE ROLE: prova. Vykker 05 directly proves a weighted base. Use the same proof logic only after sample weight is verified.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Close demonstration on a stone table: one adult hand applies a gentle sideways touch to the upper stem while the wide base remains flat and stable. Freeze the physically believable moment before release, no impossible tilt, no dramatic force, no text.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 15,
+        "tipo": "produto",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "Finish variants, same angle",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp",
+        "referencia_papel": "variante",
+        "referencia_porque": "Creative 02 and Lights Stockholm 01 to 04 prove disciplined variant comparison.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Finish variants, same angle, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Which finish fits my room?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Finish variants, same angle, image 15 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp.\nREFERENCE ROLE: variante. Creative 02 and Lights Stockholm 01 to 04 prove disciplined variant comparison.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three confirmed finish variants only, aligned frontally at identical size and angle on the same warm-ivory background, all switched off to show true color. Equal spacing, bases on one line, consistent highlights and shadows. If only one finish is supplier-confirmed, render one lamp and leave the remaining space empty rather than invent colors.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 16,
+        "tipo": "produto",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-duo",
+        "descricao": "USB-C charging detail",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "referencia_papel": "macro",
+        "referencia_porque": "The entire benchmark omits a trustworthy charging close-up. This slot is deliberate differentiation and must anchor to the real supplier photo.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: USB-C charging detail, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How does charging work?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: USB-C charging detail, image 16 in the Halo Duo product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp.\nREFERENCE ROLE: macro. The entire benchmark omits a trustworthy charging close-up. This slot is deliberate differentiation and must anchor to the real supplier photo.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: 85mm close-up of the exact charging port and included cable approaching it, not yet inserted, with the lamp switched off. Port shape and placement must match the supplier reference exactly. Neutral background, clean fingers, realistic connector geometry, no electricity effects, no labels, no fake charging indicator.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Single packshot, lit and unlit",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg",
+        "referencia_papel": "packshot",
+        "referencia_porque": "Wooj 01 and 11 establish the clean neutral packshot, material detail and lit-versus-unlit logic.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Single packshot, lit and unlit, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What exactly arrives?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Pair packshot, lit and unlit, image 1 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg.\nREFERENCE ROLE: packshot. Wooj 01 and 11 establish the clean neutral packshot, material detail and lit-versus-unlit logic.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: One cordless table lamp shown frontally on one seamless warm-ivory surface, left lamp switched on and right lamp switched off so the true finish remains visible. Both at identical scale, perfectly upright, bases aligned, products occupy 72% of frame height, at least 60% clean background, soft top-left studio key and one coherent contact shadow per base.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Balanced apartment hero",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Popular 01 proves residential scale and multiple-unit logic; the new composition removes the intrusive arm and makes the pair the mechanism.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Balanced apartment hero, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Why is the pair better than one?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Balanced apartment hero, image 2 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Popular 01 proves residential scale and multiple-unit logic; the new composition removes the intrusive arm and makes the pair the mechanism.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Compact real apartment living-dining room at blue hour. Two lamps create matching pools of warm light on opposite sides of one low console, visually balancing the room. No person, no visible power cables, no impossible floating objects. Wide enough to show both dark corners becoming useful, close enough that both products remain unmistakable.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "One versus two, fixed-camera transformation",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "referencia_papel": "ganho",
+        "referencia_porque": "Luceko 03 is the only measured before-and-after; reproduce the fixed-scene clarity without baked-in text or exaggerated exposure.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: One versus two, fixed-camera transformation, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What changes when I use the pair?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: One versus two, fixed-camera transformation, image 3 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png.\nREFERENCE ROLE: ganho. Luceko 03 is the only measured before-and-after; reproduce the fixed-scene clarity without baked-in text or exaggerated exposure.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Honest split scene photographed from one locked camera position. Left half: the same small room with one lamp and one visibly dark side. Right half: the same room with two matching lamps and balanced warm light. Furniture, exposure and camera do not change; only the second lamp and resulting light distribution change. Leave a clean horizontal band for optional HTML overlay outside the image.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Touch dimming interaction",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "referencia_papel": "prova",
+        "referencia_porque": "Vykker 05 proves stability through a hand interaction; adapt it to touch control with a simpler, anatomically safe crop.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Touch dimming interaction, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How is it controlled?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Touch dimming interaction, image 4 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png.\nREFERENCE ROLE: prova. Vykker 05 proves stability through a hand interaction; adapt it to touch control with a simpler, anatomically safe crop.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Tight 85mm close-up of one real adult hand touching the top control surface while the lamp sits stable on a walnut bedside table. Show one clean fingertip contact, realistic skin pores, correct five-finger anatomy, base fully touching the table, soft warm emission and USB-C cable absent. Crop excludes face and prevents repeated-person fatigue.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Three light temperatures",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "referencia_papel": "ganho",
+        "referencia_porque": "Luceko 05 measures the three-state idea, but this version removes marketplace graphics and preserves a truthful fixed scene.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Three light temperatures, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Can the mood change?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Three light temperatures, image 5 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png.\nREFERENCE ROLE: ganho. Luceko 05 measures the three-state idea, but this version removes marketplace graphics and preserves a truthful fixed scene.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three-panel photographic comparison of the same lamp, same camera, same bedside table and same exposure. Panel one warm light, panel two neutral light, panel three cool light. The lamp geometry, room and props remain pixel-consistent; only the emitted color temperature changes. No labels inside the image and no fake Kelvin values.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Symmetrical bedside pair",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Popular 10 proves bedside relevance; Wooj supplies the restrained editorial finish.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Symmetrical bedside pair, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Does it work in a small bedroom?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Symmetrical bedside pair, image 6 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Popular 10 proves bedside relevance; Wooj supplies the restrained editorial finish.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Small apartment bedroom, two narrow nightstands, one lamp on each side, both switched on at matching brightness. No person, no face, no cables, soft linen bedding, real wall texture, evening exposure, camera centered at mattress height. The room should look attainable, not a luxury hotel suite.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Dining pair with a distinct couple",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Lights Stockholm 07 and Restaurant 09 show the pair at dinner; this version brings it into a believable apartment and uses a unique cast.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Dining pair with a distinct couple, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How does it feel during dinner?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Dining pair with a distinct couple, image 7 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Lights Stockholm 07 and Restaurant 09 show the pair at dinner; this version brings it into a believable apartment and uses a unique cast.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Two adults aged 30 to 45 seated at a compact four-seat apartment dining table, photographed in three-quarter profile from behind, neither looking at camera. Two lamps placed symmetrically along the table create two visible pools of warm light. Natural hands, ordinary dinnerware, uncluttered scene, no stock-photo smiles. These people appear nowhere else in the campaign.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "True scale in hands",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png",
+        "referencia_papel": "escala",
+        "referencia_porque": "Vykker 10 gives the clearest human scale; this version supports the base correctly instead of carrying by the shade.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: True scale in hands, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How large and portable is one lamp?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: True scale in hands, image 8 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png.\nREFERENCE ROLE: escala. Vykker 10 gives the clearest human scale; this version supports the base correctly instead of carrying by the shade.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Different adult from the dining image, torso only, holding one lamp upright with both hands against a neutral apartment wall. One hand supports the weighted base, the other steadies the stem. Product remains geometrically exact and occupies 65% of frame height. Natural pores, correct fingers, no face, no jewelry, no text.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Metal, diffuser and touch macro",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "referencia_papel": "macro",
+        "referencia_porque": "Restaurant 08 is the strongest measured macro; expand it to the three high-risk quality points absent across the benchmark.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Metal, diffuser and touch macro, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Does the finish justify the price?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Metal, diffuser and touch macro, image 9 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp.\nREFERENCE ROLE: macro. Restaurant 08 is the strongest measured macro; expand it to the three high-risk quality points absent across the benchmark.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Extreme 85mm macro triptych without borders: brushed metal stem and joint, edge of the diffuser while lit, and touch surface with subtle fingerprint texture. Real micro-scratches and manufacturing tolerances, controlled specular highlight, shallow depth of field, no plastic smoothing.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Single box contents",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp",
+        "referencia_papel": "conteudo_caixa",
+        "referencia_porque": "Luceko 07 is the only measured content-of-box image; preserve its clarity and remove all unverified text.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Single box contents, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What comes with the pack?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Duo box contents, image 10 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp.\nREFERENCE ROLE: conteudo_caixa. Luceko 07 is the only measured content-of-box image; preserve its clarity and remove all unverified text.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Top-down flat lay on warm ivory: two identical lamps, two USB-C charging cables, two plain instruction booklets and the real packaging components only if confirmed by the supplier. Arrange in a strict grid with generous spacing and correct scale. Do not invent adapters, bulbs, remotes, certifications or printed packaging copy.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Cordless placement comparison",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg",
+        "referencia_papel": "comparativo",
+        "referencia_porque": "Wooj 09 proves multi-product comparison; Vykker 05 provides the stability cue. The comparison names categories, never brands.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Cordless placement comparison, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Why not use a traditional wired lamp?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Cordless placement comparison, image 11 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg.\nREFERENCE ROLE: comparativo. Wooj 09 proves multi-product comparison; Vykker 05 provides the stability cue. The comparison names categories, never brands.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three-column visual comparison photographed honestly: left, a traditional wired lamp with a visible cord limiting placement; center, a cheap lightweight rechargeable lamp with unstable narrow base; right, the exact Halo lamp placed freely with a stable weighted base. Same neutral surface, same exposure, equal styling quality, no competitor logos, no text, no staged damage.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 12,
+        "tipo": "produto",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-cordless-lamp",
+        "descricao": "Focused desk light",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Lights Stockholm 09 establishes task-light context; remove its artificial book typography and retain the layered-light idea.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Focused desk light, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Can it move with my workspace?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Focused desk light, image 12 in the Halo Cordless Lamp product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Lights Stockholm 09 establishes task-light context; remove its artificial book typography and retain the layered-light idea.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Real compact home office at dusk, one lamp lighting a notebook and keyboard while the second lamp softly lights a shelf behind. No person, no fake book titles, no visible cable, realistic screen reflections, product remains readable at thumbnail size.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto_frente",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Pair packshot, lit and unlit",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg",
+        "referencia_papel": "packshot",
+        "referencia_porque": "Wooj 01 and 11 establish the clean neutral packshot, material detail and lit-versus-unlit logic.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Pair packshot, lit and unlit, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What exactly arrives?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Pair packshot, lit and unlit, image 1 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/wooj.design/01.jpg.\nREFERENCE ROLE: packshot. Wooj 01 and 11 establish the clean neutral packshot, material detail and lit-versus-unlit logic.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Two identical cordless table lamps shown frontally on one seamless warm-ivory surface, left lamp switched on and right lamp switched off so the true finish remains visible. Both at identical scale, perfectly upright, bases aligned, products occupy 72% of frame height, at least 60% clean background, soft top-left studio key and one coherent contact shadow per base.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 2,
+        "tipo": "hero_emocional",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Protected balcony evening",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Creative 04 and Restaurant 12 show outdoor/hospitality use; this version stays within a protected residential condition until certification is confirmed.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Protected balcony evening, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Can I move it outside?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Protected balcony evening, image 13 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Creative 04 and Restaurant 12 show outdoor/hospitality use; this version stays within a protected residential condition until certification is confirmed.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Protected covered apartment balcony at dusk, two lamps on a small table, dry surface, no rain and no claim of waterproofing. City background softly out of focus, one chair slightly pulled back, realistic wind-free plants, warm pools of light clearly visible.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 3,
+        "tipo": "macro_detalhe",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Dining pair with a distinct couple",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "referencia_papel": "uso",
+        "referencia_porque": "Lights Stockholm 07 and Restaurant 09 show the pair at dinner; this version brings it into a believable apartment and uses a unique cast.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Dining pair with a distinct couple, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How does it feel during dinner?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Dining pair with a distinct couple, image 7 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/popular.lighting/01.webp.\nREFERENCE ROLE: uso. Lights Stockholm 07 and Restaurant 09 show the pair at dinner; this version brings it into a believable apartment and uses a unique cast.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Two adults aged 30 to 45 seated at a compact four-seat apartment dining table, photographed in three-quarter profile from behind, neither looking at camera. Two lamps placed symmetrically along the table create two visible pools of warm light. Natural hands, ordinary dinnerware, uncluttered scene, no stock-photo smiles. These people appear nowhere else in the campaign.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 4,
+        "tipo": "cena_de_uso",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Touch dimming interaction",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "referencia_papel": "prova",
+        "referencia_porque": "Vykker 05 proves stability through a hand interaction; adapt it to touch control with a simpler, anatomically safe crop.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Touch dimming interaction, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How is it controlled?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Touch dimming interaction, image 4 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png.\nREFERENCE ROLE: prova. Vykker 05 proves stability through a hand interaction; adapt it to touch control with a simpler, anatomically safe crop.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Tight 85mm close-up of one real adult hand touching the top control surface while the lamp sits stable on a walnut bedside table. Show one clean fingertip contact, realistic skin pores, correct five-finger anatomy, base fully touching the table, soft warm emission and USB-C cable absent. Crop excludes face and prevents repeated-person fatigue.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 5,
+        "tipo": "escala",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Three light temperatures",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "referencia_papel": "ganho",
+        "referencia_porque": "Luceko 05 measures the three-state idea, but this version removes marketplace graphics and preserves a truthful fixed scene.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Three light temperatures, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Can the mood change?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Three light temperatures, image 5 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png.\nREFERENCE ROLE: ganho. Luceko 05 measures the three-state idea, but this version removes marketplace graphics and preserves a truthful fixed scene.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three-panel photographic comparison of the same lamp, same camera, same bedside table and same exposure. Panel one warm light, panel two neutral light, panel three cool light. The lamp geometry, room and props remain pixel-consistent; only the emitted color temperature changes. No labels inside the image and no fake Kelvin values.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 6,
+        "tipo": "presente_montado",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor True scale in hands",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png",
+        "referencia_papel": "escala",
+        "referencia_porque": "Vykker 10 gives the clearest human scale; this version supports the base correctly instead of carrying by the shade.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor True scale in hands, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How large and portable is one lamp?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: True scale in hands, image 8 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/10.png.\nREFERENCE ROLE: escala. Vykker 10 gives the clearest human scale; this version supports the base correctly instead of carrying by the shade.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Different adult from the dining image, torso only, holding one lamp upright with both hands against a neutral apartment wall. One hand supports the weighted base, the other steadies the stem. Product remains geometrically exact and occupies 65% of frame height. Natural pores, correct fingers, no face, no jewelry, no text.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 7,
+        "tipo": "momento_entrega",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Metal, diffuser and touch macro",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "referencia_papel": "macro",
+        "referencia_porque": "Restaurant 08 is the strongest measured macro; expand it to the three high-risk quality points absent across the benchmark.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Metal, diffuser and touch macro, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Does the finish justify the price?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Metal, diffuser and touch macro, image 9 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp.\nREFERENCE ROLE: macro. Restaurant 08 is the strongest measured macro; expand it to the three high-risk quality points absent across the benchmark.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Extreme 85mm macro triptych without borders: brushed metal stem and joint, edge of the diffuser while lit, and touch surface with subtle fingerprint texture. Real micro-scratches and manufacturing tolerances, controlled specular highlight, shallow depth of field, no plastic smoothing.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 8,
+        "tipo": "acabamento",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Duo box contents",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp",
+        "referencia_papel": "conteudo_caixa",
+        "referencia_porque": "Luceko 07 is the only measured content-of-box image; preserve its clarity and remove all unverified text.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Duo box contents, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: What comes with the pack?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Duo box contents, image 10 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/luceko.com/07.webp.\nREFERENCE ROLE: conteudo_caixa. Luceko 07 is the only measured content-of-box image; preserve its clarity and remove all unverified text.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Top-down flat lay on warm ivory: two identical lamps, two USB-C charging cables, two plain instruction booklets and the real packaging components only if confirmed by the supplier. Arrange in a strict grid with generous spacing and correct scale. Do not invent adapters, bulbs, remotes, certifications or printed packaging copy.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 9,
+        "tipo": "variantes",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Cordless placement comparison",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg",
+        "referencia_papel": "comparativo",
+        "referencia_porque": "Wooj 09 proves multi-product comparison; Vykker 05 provides the stability cue. The comparison names categories, never brands.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Cordless placement comparison, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Why not use a traditional wired lamp?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Cordless placement comparison, image 11 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/wooj.design/09.jpg.\nREFERENCE ROLE: comparativo. Wooj 09 proves multi-product comparison; Vykker 05 provides the stability cue. The comparison names categories, never brands.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three-column visual comparison photographed honestly: left, a traditional wired lamp with a visible cord limiting placement; center, a cheap lightweight rechargeable lamp with unstable narrow base; right, the exact Halo lamp placed freely with a stable weighted base. Same neutral surface, same exposure, equal styling quality, no competitor logos, no text, no staged damage.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 10,
+        "tipo": "lifestyle_amplo",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Weighted-base stability proof",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "referencia_papel": "prova",
+        "referencia_porque": "Vykker 05 directly proves a weighted base. Use the same proof logic only after sample weight is verified.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Weighted-base stability proof, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Will it tip over easily?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Weighted-base stability proof, image 14 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/vykker.com/05.png.\nREFERENCE ROLE: prova. Vykker 05 directly proves a weighted base. Use the same proof logic only after sample weight is verified.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Close demonstration on a stone table: one adult hand applies a gentle sideways touch to the upper stem while the wide base remains flat and stable. Freeze the physically believable moment before release, no impossible tilt, no dramatic force, no text.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 11,
+        "tipo": "o_que_vem_na_caixa",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor Finish variants, same angle",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp",
+        "referencia_papel": "variante",
+        "referencia_porque": "Creative 02 and Lights Stockholm 01 to 04 prove disciplined variant comparison.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor Finish variants, same angle, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: Which finish fits my room?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: Finish variants, same angle, image 15 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/creative.lighting/02.webp.\nREFERENCE ROLE: variante. Creative 02 and Lights Stockholm 01 to 04 prove disciplined variant comparison.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: Three confirmed finish variants only, aligned frontally at identical size and angle on the same warm-ivory background, all switched off to show true color. Equal spacing, bases on one line, consistent highlights and shadows. If only one finish is supplier-confirmed, render one lamp and leave the remaining space empty rather than invent colors.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 12,
+        "tipo": "produto",
+        "status": "nova",
+        "formato": null,
+        "produto_handle": "halo-outdoor-pair",
+        "descricao": "Outdoor USB-C charging detail",
+        "referencia_cena_arquivo": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "referencia_papel": "macro",
+        "referencia_porque": "The entire benchmark omits a trustworthy charging close-up. This slot is deliberate differentiation and must anchor to the real supplier photo.",
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": true,
+            "opcional": false
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto",
+            "cena"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Outdoor USB-C charging detail, galeria de PDP da marca Halora Home. Galeria da PDP. Responde: How does charging work?\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 1:1, 2048x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nCONTEXT: USB-C charging detail, image 16 in the Halo Outdoor Pair product gallery.\nFORMAT: 1:1, 2048x2048.\nREFERENCE TO ATTACH: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp.\nREFERENCE ROLE: macro. The entire benchmark omits a trustworthy charging close-up. This slot is deliberate differentiation and must anchor to the real supplier photo.\n\nUse the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind.\n\nSHOT: 85mm close-up of the exact charging port and included cable approaching it, not yet inserted, with the lamp switched off. Port shape and placement must match the supplier reference exactly. Neutral background, clean fingers, realistic connector geometry, no electricity effects, no labels, no fake charging indicator.\n\nColor system: warm ivory #F2EBDD, charcoal #171916, controlled amber light #C68A4B, restrained mineral green #7C846F. Camera quality: full-frame commercial photography, 50mm for product and room views, 85mm for details, natural perspective, fine material texture, no plastic CGI surface. Product must remain the brightest intentional object when switched on. Avoid: any text, letters, words, numbers, captions, labels, watermarks, logos, fake book titles, overexposure inside the diffuser, plastic CGI surfaces, repeated people. Preserve detail in both the lit shade and the metal body."
+      },
+      {
+        "posicao": 1,
+        "tipo": "descricao_why-two",
+        "status": "nova",
+        "familia": "descricao",
+        "formato": "16:9, 2048x1152",
+        "produto_handle": "halo-duo",
+        "descricao": "Why two lamps balance the room",
+        "bloco_da_pdp": null,
+        "texto_por_cima": true,
+        "referencia_cena_arquivo": null,
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": false,
+            "opcional": true
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Why two lamps balance the room, galeria de PDP da marca Halora Home. Descricao da PDP\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 16:9, 2048x1152\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/luceko.com/03.png (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nLocked-camera wide comparison of the same compact apartment room with one cordless lamp on the left state and two coordinated lamps on the right state. Same furniture and exposure, only the second point of light changes. Leave clean negative space for HTML copy. Use the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind."
+      },
+      {
+        "posicao": 2,
+        "tipo": "descricao_technical",
+        "status": "nova",
+        "familia": "descricao",
+        "formato": "4:5, 1638x2048",
+        "produto_handle": "halo-duo",
+        "descricao": "Technical details before purchase",
+        "bloco_da_pdp": null,
+        "texto_por_cima": true,
+        "referencia_cena_arquivo": null,
+        "anexar": "Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp",
+        "anexos": [
+          {
+            "ordem": 1,
+            "tipo": "produto",
+            "papel": "a peça REAL, para ela sair idêntica",
+            "origem": null,
+            "pendente": true
+          },
+          {
+            "ordem": 2,
+            "tipo": "cena",
+            "papel": "a estética do nicho, para a foto parecer da categoria",
+            "origem": null,
+            "pendente": false,
+            "opcional": true
+          }
+        ],
+        "bloco_em_aberto": {
+          "falta": [
+            "produto"
+          ],
+          "texto": "Falta a imagem real deste produto para finalizar a identidade visual. Anexe 1 foto do fornecedor e o bloco fecha."
+        },
+        "prompt": "CONTEXTO: Technical details before purchase, galeria de PDP da marca Halora Home. Descricao da PDP\nMARCA: Warm, balanced light. No outlet required.\nFORMATO: 4:5, 1638x2048\nREFERENCIA A ANEXAR: Referencia de imagens - cena e prompt/concorrentes/restaurant.lighting/08.webp (a âncora manda sobre qualquer descrição de rosto, cabelo e pele)\n\nVertical editorial macro layout showing the exact touch surface, charging port, diffuser edge and weighted base in four coherent photographic crops. No dimensions or claims inside the image. Use the attached supplier/product reference as the absolute geometry constraint. Preserve the exact silhouette, disc-shaped shade, straight stem, circular weighted base, metal finish, proportions, touch surface and charging-port placement. Do not redesign the lamp. Premium accessible residential lighting, truthful materials, physically coherent reflections, realistic contact shadows, no fake reviews, no invented certification, no watermark, no logo, no letters, no words, no numbers, no text of any kind."
+      }
+    ]
+  },
+  "_pendencias": [
+    "3 de 3 produto(s) sem foto do fornecedor em `imagens`: nesses o `produto-real.js` da /montar-loja não tem o que baixar e a imagem gerada sai com a peça inventada. O link direto está em `fornecedor_url`, então é um clique no Passo 5",
+    "nenhum produto com papel \"bump\" no catálogo: `addons[]` sai vazio e o `validar-build.js` reprova. Todo plano precisa de 2 a 3 add-ons de presente ou upsell",
+    "as 6 páginas saem com `corpo_html` vazio: política é texto jurídico do operador e a skill não escreve promessa de frete, prazo nem reembolso no lugar dele. Promessa publicada vincula"
+  ],
+  "padrao_do_mercado": {
+    "_nota": "Medido nas paginas dos concorrentes desta pesquisa. Use como regua: nao remonte por padrao proprio.",
+    "galeria": {
+      "imagens_por_pdp": {
+        "minimo": 10,
+        "mediana": 13,
+        "maximo": 44
+      },
+      "proporcao_dominante": {
+        "proporcao": "1:1",
+        "em": "78 de 81"
+      },
+      "resolucao_mediana": {
+        "largura": 1024,
+        "altura": 1024
+      },
+      "peso_mediano_kb": 156,
+      "lojas_medidas": 7,
+      "_leitura": "O mercado publica 13 imagens por PDP, e pelo menos 3 delas nao sao foto: sao peca grafica (ganho, comparativo, prova social)."
+    },
+    "papeis_de_imagem": {
+      "prova": {
+        "de": 5,
+        "a": 5,
+        "quantas": 1
+      },
+      "escala": {
+        "de": 10,
+        "a": 10,
+        "quantas": 1
+      },
+      "ganho": {
+        "de": 3,
+        "a": 3,
+        "quantas": 1
+      },
+      "conteudo_caixa": {
+        "de": 7,
+        "a": 7,
+        "quantas": 1
+      },
+      "uso": {
+        "de": 1,
+        "a": 1,
+        "quantas": 1
+      },
+      "variante": {
+        "de": 2,
+        "a": 2,
+        "quantas": 1
+      },
+      "macro": {
+        "de": 8,
+        "a": 8,
+        "quantas": 1
+      },
+      "packshot": {
+        "de": 1,
+        "a": 1,
+        "quantas": 1
+      },
+      "comparativo": {
+        "de": 9,
+        "a": 9,
+        "quantas": 1
+      }
+    },
+    "pdp_conferida": null,
+    "home_conferida": null
+  }
+}

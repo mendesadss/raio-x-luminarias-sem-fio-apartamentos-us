@@ -1,0 +1,392 @@
+{
+  "geradoEm": "2026-08-24T14:36:52.024Z",
+  "aviso": "O carregamento do concorrente sai do HTML salvo (peso de documento e contagem de recurso), não de uma visita nova. A responsividade só é medida do nosso lado: o HTML salvo do concorrente perde o CSS externo, e medi-la ali seria medir página sem estilo.",
+  "paginas": {
+    "home": {
+      "nosso": {
+        "arquivo": "mockup-home.html",
+        "caminho": "Raio-X Nova\\2026-08 Luminarias Sem Fio para Apartamentos US\\paginas\\mockup-home.html",
+        "oferta": {
+          "presentes": [
+            "preco",
+            "preco_riscado",
+            "garantia",
+            "frete",
+            "quantidade",
+            "prova",
+            "parcelamento",
+            "faq"
+          ],
+          "faltando": [],
+          "opcionais_ausentes": [
+            "urgencia"
+          ],
+          "nota": 8,
+          "de": 8
+        },
+        "ux": {
+          "imagens": 13,
+          "imagens_sem_alt": 0,
+          "pct_com_alt": 100,
+          "ctas": 2,
+          "campos_form": 0,
+          "headings": 14,
+          "h1": 1,
+          "links": 20
+        },
+        "carregamento": {
+          "kb": 8.5,
+          "scripts": 0,
+          "scripts_externos": 0,
+          "css_externo": 1,
+          "imagens": 13,
+          "iframes": 0,
+          "fontes": 0
+        },
+        "design": {
+          "cores_distintas": 0,
+          "familias_tipograficas": 0,
+          "secoes": 9,
+          "secoes_brutas": 12,
+          "proxy": true
+        },
+        "responsivo": {
+          "larguras": [
+            {
+              "largura": 360,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 18
+            },
+            {
+              "largura": 390,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 18
+            },
+            {
+              "largura": 768,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 18
+            },
+            {
+              "largura": 1024,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 18
+            },
+            {
+              "largura": 1440,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 18
+            }
+          ],
+          "quebra_em": [],
+          "ok": true,
+          "menor_fonte": 14.5,
+          "alvos_pequenos": 18
+        }
+      },
+      "mercado_n": 7,
+      "lojas": [
+        "creative-lighting",
+        "lightsstockholm-com",
+        "luceko-com",
+        "popular-lighting",
+        "restaurant-lighting",
+        "vykker-com",
+        "wooj-design"
+      ],
+      "comparacao": [
+        {
+          "dimensao": "oferta",
+          "tipo": "medido",
+          "nosso": "8 de 8 sinais",
+          "deles": "8 de 8 (mediana)",
+          "veredito": "EMPATE",
+          "porque": "os dois em 8",
+          "detalhe": "todos os sinais presentes"
+        },
+        {
+          "dimensao": "carregamento",
+          "tipo": "medido",
+          "nosso": "8.5 KB · 0 script(s)",
+          "deles": "700.4 KB · 59 script(s) (mediana)",
+          "veredito": "MELHOR",
+          "porque": "nosso 8.5 contra 700.4 do mercado",
+          "detalhe": "peso de documento e contagem de recurso, não tempo de tela"
+        },
+        {
+          "dimensao": "UX",
+          "tipo": "medido",
+          "nosso": "100% das imagens com alt · 1 h1",
+          "deles": "100% com alt (mediana)",
+          "veredito": "EMPATE",
+          "porque": "os dois em 100",
+          "detalhe": "um h1 por página, como manda"
+        },
+        {
+          "dimensao": "layout",
+          "tipo": "medido",
+          "nosso": "9 seções",
+          "deles": "6 seções (mediana)",
+          "veredito": "MELHOR",
+          "porque": "nosso 9 contra 6 do mercado",
+          "detalhe": "contagem de blocos DE CONTEÚDO (header, footer e barra de aviso descontados): 12 brutos do nosso lado"
+        },
+        {
+          "dimensao": "web design",
+          "tipo": "proxy",
+          "nosso": "0 cores · 0 família(s)",
+          "deles": "99 cores · 8 família(s) (mediana)",
+          "veredito": "MELHOR",
+          "porque": "nosso 0 contra 8 do mercado",
+          "detalhe": "⚠ PROXY: consistência tipográfica não é qualidade de design. Isto não substitui olhar o print"
+        }
+      ],
+      "responsivo": {
+        "larguras": [
+          {
+            "largura": 360,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 18
+          },
+          {
+            "largura": 390,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 18
+          },
+          {
+            "largura": 768,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 18
+          },
+          {
+            "largura": 1024,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 18
+          },
+          {
+            "largura": 1440,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 18
+          }
+        ],
+        "quebra_em": [],
+        "ok": true,
+        "menor_fonte": 14.5,
+        "alvos_pequenos": 18
+      }
+    },
+    "pdp": {
+      "nosso": {
+        "arquivo": "mockup-pdp.html",
+        "caminho": "Raio-X Nova\\2026-08 Luminarias Sem Fio para Apartamentos US\\paginas\\mockup-pdp.html",
+        "oferta": {
+          "presentes": [
+            "preco",
+            "preco_riscado",
+            "garantia",
+            "frete",
+            "quantidade",
+            "prova",
+            "urgencia",
+            "parcelamento",
+            "faq"
+          ],
+          "faltando": [],
+          "opcionais_ausentes": [],
+          "nota": 8,
+          "de": 8
+        },
+        "ux": {
+          "imagens": 14,
+          "imagens_sem_alt": 0,
+          "pct_com_alt": 100,
+          "ctas": 5,
+          "campos_form": 0,
+          "headings": 8,
+          "h1": 1,
+          "links": 18
+        },
+        "carregamento": {
+          "kb": 8.9,
+          "scripts": 0,
+          "scripts_externos": 0,
+          "css_externo": 1,
+          "imagens": 14,
+          "iframes": 0,
+          "fontes": 0
+        },
+        "design": {
+          "cores_distintas": 0,
+          "familias_tipograficas": 0,
+          "secoes": 9,
+          "secoes_brutas": 9,
+          "proxy": true
+        },
+        "responsivo": {
+          "larguras": [
+            {
+              "largura": 360,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 16
+            },
+            {
+              "largura": 390,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 16
+            },
+            {
+              "largura": 768,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 16
+            },
+            {
+              "largura": 1024,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 16
+            },
+            {
+              "largura": 1440,
+              "overflow": 0,
+              "menorFonte": 14.5,
+              "alvosPequenos": 16
+            }
+          ],
+          "quebra_em": [],
+          "ok": true,
+          "menor_fonte": 14.5,
+          "alvos_pequenos": 16
+        }
+      },
+      "mercado_n": 28,
+      "lojas": [
+        "creative-lighting",
+        "creative-lighting",
+        "creative-lighting",
+        "creative-lighting",
+        "lightsstockholm-com",
+        "lightsstockholm-com",
+        "lightsstockholm-com",
+        "lightsstockholm-com",
+        "luceko-com",
+        "luceko-com",
+        "luceko-com",
+        "luceko-com",
+        "popular-lighting",
+        "popular-lighting",
+        "popular-lighting",
+        "popular-lighting",
+        "restaurant-lighting",
+        "restaurant-lighting",
+        "restaurant-lighting",
+        "restaurant-lighting",
+        "vykker-com",
+        "vykker-com",
+        "vykker-com",
+        "vykker-com",
+        "wooj-design",
+        "wooj-design",
+        "wooj-design",
+        "wooj-design"
+      ],
+      "comparacao": [
+        {
+          "dimensao": "oferta",
+          "tipo": "medido",
+          "nosso": "8 de 8 sinais",
+          "deles": "8 de 8 (mediana)",
+          "veredito": "EMPATE",
+          "porque": "os dois em 8",
+          "detalhe": "todos os sinais presentes"
+        },
+        {
+          "dimensao": "carregamento",
+          "tipo": "medido",
+          "nosso": "8.9 KB · 0 script(s)",
+          "deles": "1016.9 KB · 64 script(s) (mediana)",
+          "veredito": "MELHOR",
+          "porque": "nosso 8.9 contra 1016.9 do mercado",
+          "detalhe": "peso de documento e contagem de recurso, não tempo de tela"
+        },
+        {
+          "dimensao": "UX",
+          "tipo": "medido",
+          "nosso": "100% das imagens com alt · 1 h1",
+          "deles": "100% com alt (mediana)",
+          "veredito": "EMPATE",
+          "porque": "os dois em 100",
+          "detalhe": "um h1 por página, como manda"
+        },
+        {
+          "dimensao": "layout",
+          "tipo": "medido",
+          "nosso": "9 seções",
+          "deles": "5 seções (mediana)",
+          "veredito": "MELHOR",
+          "porque": "nosso 9 contra 5 do mercado",
+          "detalhe": "contagem de blocos DE CONTEÚDO (header, footer e barra de aviso descontados): 9 brutos do nosso lado"
+        },
+        {
+          "dimensao": "web design",
+          "tipo": "proxy",
+          "nosso": "0 cores · 0 família(s)",
+          "deles": "146 cores · 9 família(s) (mediana)",
+          "veredito": "MELHOR",
+          "porque": "nosso 0 contra 9 do mercado",
+          "detalhe": "⚠ PROXY: consistência tipográfica não é qualidade de design. Isto não substitui olhar o print"
+        }
+      ],
+      "responsivo": {
+        "larguras": [
+          {
+            "largura": 360,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 16
+          },
+          {
+            "largura": 390,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 16
+          },
+          {
+            "largura": 768,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 16
+          },
+          {
+            "largura": 1024,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 16
+          },
+          {
+            "largura": 1440,
+            "overflow": 0,
+            "menorFonte": 14.5,
+            "alvosPequenos": 16
+          }
+        ],
+        "quebra_em": [],
+        "ok": true,
+        "menor_fonte": 14.5,
+        "alvos_pequenos": 16
+      }
+    }
+  }
+}

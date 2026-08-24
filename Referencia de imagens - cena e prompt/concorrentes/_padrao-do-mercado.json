@@ -1,0 +1,1013 @@
+{
+  "geradoEm": "2026-08-24T14:33:34.877Z",
+  "padrao": {
+    "lojas_medidas": 7,
+    "imagens_por_pdp": {
+      "minimo": 10,
+      "mediana": 13,
+      "maximo": 44
+    },
+    "resolucao_mediana": {
+      "largura": 1024,
+      "altura": 1024
+    },
+    "proporcao_dominante": {
+      "proporcao": "1:1",
+      "em": "78 de 81"
+    },
+    "peso_mediano_kb": 156,
+    "distribuicao_proporcao": {
+      "1:1": 78,
+      "1.25:1": 1,
+      "1.08:1": 1
+    }
+  },
+  "lojas": [
+    {
+      "loja": "lightsstockholm.com",
+      "produto": "Stockholm | Buy 1 Get 1 Free",
+      "handle": "table-lamp-stockholm-buy1-get-1free",
+      "origem": "anunciado",
+      "url": "https://lightsstockholm.com/products/table-lamp-stockholm-buy1-get-1free",
+      "preco": 149,
+      "variantes": 4,
+      "imagens_na_pdp": 10,
+      "baixadas": 10,
+      "pdps": [
+        {
+          "handle": "table-lamp-stockholm-buy1-get-1free",
+          "origem": "anunciado",
+          "produto": "Stockholm | Buy 1 Get 1 Free",
+          "url": "https://lightsstockholm.com/products/table-lamp-stockholm-buy1-get-1free",
+          "preco": 149,
+          "variantes": 4,
+          "imagens_na_pdp": 10,
+          "baixadas": 10
+        }
+      ],
+      "imagens": [
+        {
+          "posicao": 1,
+          "arquivo": "01.png",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1128,
+          "altura": 1128,
+          "proporcao": "1:1",
+          "kb": 112,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/1_8aecda79-8659-421e-bff0-40c92168b043.png?v=1775814134"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "02.png",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1128,
+          "altura": 1128,
+          "proporcao": "1:1",
+          "kb": 114,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/1_db536705-a795-45ad-9803-08da2295bdae.png?v=1775814134"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "03.png",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1128,
+          "altura": 1128,
+          "proporcao": "1:1",
+          "kb": 117,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/1_92cbd536-eb3a-4566-a0db-ee6300b6d5e6.png?v=1775814134"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "04.png",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1128,
+          "altura": 1128,
+          "proporcao": "1:1",
+          "kb": 43,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/1_a19b145d-f11f-4a53-a34e-699e0cdb3e5c.png?v=1775814184"
+        },
+        {
+          "posicao": 5,
+          "arquivo": "05.jpg",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1988,
+          "altura": 1590,
+          "proporcao": "1.25:1",
+          "kb": 505,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/black-dimmable-led-table-lamp-lights-stockholm.jpg?v=1775814184"
+        },
+        {
+          "posicao": 6,
+          "arquivo": "06.jpg",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": null,
+          "altura": null,
+          "proporcao": null,
+          "kb": 12751,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/Modern_Wireless_Table_Lamp.gif?v=1775814184"
+        },
+        {
+          "posicao": 7,
+          "arquivo": "07.jpg",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1078,
+          "altura": 1078,
+          "proporcao": "1:1",
+          "kb": 78,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/IMG_1993_8.jpg?v=1775814134"
+        },
+        {
+          "posicao": 8,
+          "arquivo": "08.jpg",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1120,
+          "altura": 1120,
+          "proporcao": "1:1",
+          "kb": 60,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/Modern_Wireless_Table_Lamp.jpg?v=1775814184"
+        },
+        {
+          "posicao": 9,
+          "arquivo": "09.png",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1730,
+          "altura": 1606,
+          "proporcao": "1.08:1",
+          "kb": 2849,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/2026-04-10_12.45.16.png?v=1775817948"
+        },
+        {
+          "posicao": 10,
+          "arquivo": "10.png",
+          "de": "table-lamp-stockholm-buy1-get-1free",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 1122,
+          "url_original": "https://cdn.shopify.com/s/files/1/0675/0437/4024/files/ChatGPT_Image_Apr_10_2026_12_10_04_PM.png?v=1775815898"
+        }
+      ]
+    },
+    {
+      "loja": "vykker.com",
+      "produto": "The EMBAR Game Lamp",
+      "handle": "embargame",
+      "origem": "anunciado",
+      "url": "https://vykker.com/products/embargame",
+      "preco": 49,
+      "variantes": 3,
+      "imagens_na_pdp": 13,
+      "baixadas": 12,
+      "pdps": [
+        {
+          "handle": "embargame",
+          "origem": "anunciado",
+          "produto": "The EMBAR Game Lamp",
+          "url": "https://vykker.com/products/embargame",
+          "preco": 49,
+          "variantes": 3,
+          "imagens_na_pdp": 13,
+          "baixadas": 12
+        }
+      ],
+      "imagens": [
+        {
+          "posicao": 1,
+          "arquivo": "01.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 429,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_3664daea-1f99-4644-ad1b-b5626bad7267_1.png?v=1767922871"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "02.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 421,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_57dbae35-926f-4bd5-9a56-db4493558a89_1.png?v=1767922900"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "03.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 402,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_c163dbf6-8b2e-4fe4-96fa-891086118a42_1.png?v=1767922900"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "04.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 405,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_e1b36c61-7f08-4a5c-ab64-73dc2795130f_1.png?v=1767922900"
+        },
+        {
+          "posicao": 5,
+          "arquivo": "05.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 278,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_3678fe82-50fe-49e5-874c-25c2d0c14696_1.png?v=1767922871"
+        },
+        {
+          "posicao": 6,
+          "arquivo": "06.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 389,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_6d056bb5-e6af-45ae-a5e6-c1ab880e4994_1.png?v=1767922871"
+        },
+        {
+          "posicao": 7,
+          "arquivo": "07.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 345,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/11_1.png?v=1775089433"
+        },
+        {
+          "posicao": 8,
+          "arquivo": "08.png",
+          "de": "embargame",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 388,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/IMG2_1.png?v=1768420575"
+        },
+        {
+          "posicao": 9,
+          "arquivo": "09.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 404,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_bf474aac-a053-4bf5-ad01-aa929efeff2c_1.png?v=1775089433"
+        },
+        {
+          "posicao": 10,
+          "arquivo": "10.png",
+          "de": "embargame",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 359,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/Untitleddesign-2026-01-01T180513.369_1.png?v=1775089433"
+        },
+        {
+          "posicao": 11,
+          "arquivo": "11.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 456,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_abc6783c-1b26-48b8-b1e6-2c54525ff1bd_1.png?v=1775089433"
+        },
+        {
+          "posicao": 12,
+          "arquivo": "12.png",
+          "de": "embargame",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 431,
+          "url_original": "https://cdn.shopify.com/s/files/1/0835/0416/9271/files/picture_response_4b4fba26-f9a9-4e65-a7f1-5747ecff6731_1.png?v=1775089433"
+        }
+      ]
+    },
+    {
+      "loja": "luceko.com",
+      "produto": "MODERN TABLE LAMP",
+      "handle": "modern-table-lamp",
+      "origem": "anunciado",
+      "url": "https://luceko.com/products/modern-table-lamp",
+      "preco": 115.99,
+      "variantes": 3,
+      "imagens_na_pdp": 11,
+      "baixadas": 11,
+      "pdps": [
+        {
+          "handle": "modern-table-lamp",
+          "origem": "anunciado",
+          "produto": "MODERN TABLE LAMP",
+          "url": "https://luceko.com/products/modern-table-lamp",
+          "preco": 115.99,
+          "variantes": 3,
+          "imagens_na_pdp": 11,
+          "baixadas": 11
+        }
+      ],
+      "imagens": [
+        {
+          "posicao": 1,
+          "arquivo": "01.png",
+          "de": "modern-table-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 4205,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/hf_20260713_071017_7ddc41a8-1b01-44d8-89d1-b9b4c80c8519_1.png?v=1783946297"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "02.png",
+          "de": "modern-table-lamp",
+          "largura": 1024,
+          "altura": 1024,
+          "proporcao": "1:1",
+          "kb": 1443,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/hf_20260301_153557_2f992c5d-721c-4e44-8bce-0d134849ff7f.png?v=1772379492"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "03.png",
+          "de": "modern-table-lamp",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 1620,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/1.png?v=1772379492"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "04.png",
+          "de": "modern-table-lamp",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 1436,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/Free_Ebook_WIth_Every_Purchase_67.png?v=1772379492"
+        },
+        {
+          "posicao": 5,
+          "arquivo": "05.png",
+          "de": "modern-table-lamp",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 847,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/2_b090ec71-af70-45de-a17d-0fa319ecce88.png?v=1772379492"
+        },
+        {
+          "posicao": 6,
+          "arquivo": "06.png",
+          "de": "modern-table-lamp",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 1557,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/Free_Ebook_WIth_Every_Purchase_-_2025-07-16T234352.482.png?v=1772379492"
+        },
+        {
+          "posicao": 7,
+          "arquivo": "07.webp",
+          "de": "modern-table-lamp",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 79,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/Free_Ebook_WIth_Every_Purchase_33.webp?v=1772379492"
+        },
+        {
+          "posicao": 8,
+          "arquivo": "08.png",
+          "de": "modern-table-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 4707,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/hf_20260713_072724_1ceefb1e-2c9e-462b-bef2-5df7b98c4369_1.png?v=1783946297"
+        },
+        {
+          "posicao": 9,
+          "arquivo": "09.png",
+          "de": "modern-table-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 4471,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/b15a4cda-521f-4abc-9e0c-a9288918ac88_2.png?v=1772379492"
+        },
+        {
+          "posicao": 10,
+          "arquivo": "10.png",
+          "de": "modern-table-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 4583,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/hf_20260713_072311_6e7b44ec-24aa-4702-b186-88a1194237de_1.png?v=1783946297"
+        },
+        {
+          "posicao": 11,
+          "arquivo": "11.png",
+          "de": "modern-table-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 4578,
+          "url_original": "https://cdn.shopify.com/s/files/1/0753/2478/4879/files/caa66ab2-34d0-47ef-9361-6235e8d09077_1.png?v=1772379492"
+        }
+      ]
+    },
+    {
+      "loja": "popular.lighting",
+      "produto": "Brilliance  - Table Lamp",
+      "handle": "brilliance",
+      "origem": "anunciado",
+      "url": "https://popular.lighting/products/brilliance",
+      "preco": 159,
+      "variantes": 3,
+      "imagens_na_pdp": 22,
+      "baixadas": 12,
+      "pdps": [
+        {
+          "handle": "brilliance",
+          "origem": "anunciado",
+          "produto": "Brilliance  - Table Lamp",
+          "url": "https://popular.lighting/products/brilliance",
+          "preco": 159,
+          "variantes": 3,
+          "imagens_na_pdp": 22,
+          "baixadas": 12
+        }
+      ],
+      "imagens": [
+        {
+          "posicao": 1,
+          "arquivo": "01.webp",
+          "de": "brilliance",
+          "largura": 750,
+          "altura": 750,
+          "proporcao": "1:1",
+          "kb": 80,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/Brilliancetablelamp_popularlighting_restaurantlighting_barlight_bartablelamp._5.webp?v=1778827737"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "02.webp",
+          "de": "brilliance",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 197,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/Brilliance_cordlesstablelamp_restaurantlamp_goldbarlamp_popularlighting_twogoldtablelamps.webp?v=1778226905"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "03.png",
+          "de": "brilliance",
+          "largura": 675,
+          "altura": 675,
+          "proporcao": "1:1",
+          "kb": 557,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/brilliancetablelamp_popularlighting.png?v=1781785703"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "04.webp",
+          "de": "brilliance",
+          "largura": 675,
+          "altura": 675,
+          "proporcao": "1:1",
+          "kb": 71,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/Brilliancelamp_popularlighting_product.webp?v=1778226813"
+        },
+        {
+          "posicao": 5,
+          "arquivo": "05.webp",
+          "de": "brilliance",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 140,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/rn-image_picker_lib_temp_a3ac36fc-6160-404d-931d-de8d13a46f61.webp?v=1786801880"
+        },
+        {
+          "posicao": 6,
+          "arquivo": "06.jpg",
+          "de": "brilliance",
+          "largura": 2048,
+          "altura": 2047,
+          "proporcao": "1:1",
+          "kb": 291,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/rn-image_picker_lib_temp_1b456b1c-0f94-455f-8bdb-c09bca0511fc.jpg?v=1786901572"
+        },
+        {
+          "posicao": 7,
+          "arquivo": "07.webp",
+          "de": "brilliance",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 156,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/rn-image_picker_lib_temp_d2fef13b-2e72-4ac1-b619-ccc05ca1a4c0.webp?v=1786801852"
+        },
+        {
+          "posicao": 8,
+          "arquivo": "08.webp",
+          "de": "brilliance",
+          "largura": 1080,
+          "altura": 1080,
+          "proporcao": "1:1",
+          "kb": 108,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/rn-image_picker_lib_temp_1aa62a9e-7158-4a36-bbc8-23e13ff5fad5.webp?v=1786801902"
+        },
+        {
+          "posicao": 9,
+          "arquivo": "09.png",
+          "de": "brilliance",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 1102,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/BrillianceTableLamp.PopularLighting.black_b5547d47-4155-466a-9020-a50dd5d956c5.png?v=1785831342"
+        },
+        {
+          "posicao": 10,
+          "arquivo": "10.webp",
+          "de": "brilliance",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 87,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/brilliancetablelamp_bedsidetablelamp.popularlighting.webp?v=1778657019"
+        },
+        {
+          "posicao": 11,
+          "arquivo": "11.png",
+          "de": "brilliance",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 1073,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/Brilliance35.png?v=1776431243"
+        },
+        {
+          "posicao": 12,
+          "arquivo": "12.webp",
+          "de": "brilliance",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 89,
+          "url_original": "https://cdn.shopify.com/s/files/1/0623/0088/1082/files/brilliancetablelamp.Popularlightingtablelamp.Barlamp.Restaurantlamp.Restaurantlighting.Creativelighting.webp?v=1778670970"
+        }
+      ]
+    },
+    {
+      "loja": "creative.lighting",
+      "produto": "Dimmable Tall Table Lamp",
+      "handle": "dimmable-tall-table-lamp",
+      "origem": "anunciado",
+      "url": "https://creative.lighting/products/dimmable-tall-table-lamp",
+      "preco": 367,
+      "variantes": 13,
+      "imagens_na_pdp": 44,
+      "baixadas": 12,
+      "pdps": [
+        {
+          "handle": "dimmable-tall-table-lamp",
+          "origem": "anunciado",
+          "produto": "Dimmable Tall Table Lamp",
+          "url": "https://creative.lighting/products/dimmable-tall-table-lamp",
+          "preco": 367,
+          "variantes": 13,
+          "imagens_na_pdp": 44,
+          "baixadas": 12
+        }
+      ],
+      "imagens": [
+        {
+          "posicao": 1,
+          "arquivo": "01.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 87,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/1000px.webp?v=1783476361"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "02.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 159,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/3_clolors.webp?v=1748310558"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "03.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 69,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/white_fcc586de-f0aa-4bd1-86e2-747ddab7f136.webp?v=1748310558"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "04.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 79,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/yellow-2.webp?v=1748310558"
+        },
+        {
+          "posicao": 5,
+          "arquivo": "05.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 86,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/Matte_Blue.webp?v=1748310558"
+        },
+        {
+          "posicao": 6,
+          "arquivo": "06.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 68,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/black-2.webp?v=1748310558"
+        },
+        {
+          "posicao": 7,
+          "arquivo": "07.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 81,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/matte_green_2.webp?v=1748310558"
+        },
+        {
+          "posicao": 8,
+          "arquivo": "08.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 89,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/gold.webp?v=1748310559"
+        },
+        {
+          "posicao": 9,
+          "arquivo": "09.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 131,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/white_2.webp?v=1748310559"
+        },
+        {
+          "posicao": 10,
+          "arquivo": "10.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 73,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/yellow_1bd05a2d-21be-448a-ac64-dab39e605c13.webp?v=1748310559"
+        },
+        {
+          "posicao": 11,
+          "arquivo": "11.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 79,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/matte_green.webp?v=1748310559"
+        },
+        {
+          "posicao": 12,
+          "arquivo": "12.webp",
+          "de": "dimmable-tall-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 101,
+          "url_original": "https://cdn.shopify.com/s/files/1/0526/5929/0273/files/01_185fdc23-756d-475e-b9a0-3ebab630e477_1.webp?v=1780455916"
+        }
+      ]
+    },
+    {
+      "loja": "restaurant.lighting",
+      "produto": "Classic Elegance Table Lamp",
+      "handle": "classic-elegance-table-lamp",
+      "origem": "anunciado",
+      "url": "https://restaurant.lighting/products/classic-elegance-table-lamp",
+      "preco": 368,
+      "variantes": 2,
+      "imagens_na_pdp": 16,
+      "baixadas": 12,
+      "pdps": [
+        {
+          "handle": "classic-elegance-table-lamp",
+          "origem": "anunciado",
+          "produto": "Classic Elegance Table Lamp",
+          "url": "https://restaurant.lighting/products/classic-elegance-table-lamp",
+          "preco": 368,
+          "variantes": 2,
+          "imagens_na_pdp": 16,
+          "baixadas": 12
+        }
+      ],
+      "imagens": [
+        {
+          "posicao": 1,
+          "arquivo": "01.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 88,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/Untitled_design_cd715497-70d9-44f1-9eb8-07ddfdae2424.webp?v=1786323755"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "02.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 43,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/9_76addcc6-bc4b-4c92-972e-d776dfa00ca3.webp?v=1786323755"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "03.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 79,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/11_39ee1c84-d122-4c11-b2da-451358bebf3a.webp?v=1786323755"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "04.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 46,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/5_4519dfd9-72bc-47a5-a8b9-40c7509d5c60.webp?v=1786323755"
+        },
+        {
+          "posicao": 5,
+          "arquivo": "05.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 78,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/7_4e422dbf-f0d6-4059-9429-fb15ded5a03e.webp?v=1786323755"
+        },
+        {
+          "posicao": 6,
+          "arquivo": "06.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 84,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/10_68f02e88-150d-4adc-9fbc-9542f0aa4865.webp?v=1786323755"
+        },
+        {
+          "posicao": 7,
+          "arquivo": "07.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 76,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/ele-3_db35d2fc-9d68-465c-8051-e5da2e8e5c2f.webp?v=1786323755"
+        },
+        {
+          "posicao": 8,
+          "arquivo": "08.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 1000,
+          "altura": 1000,
+          "proporcao": "1:1",
+          "kb": 72,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/ele-2_e677a43a-3a13-46e6-ac8e-7efa382249f9.webp?v=1786323755"
+        },
+        {
+          "posicao": 9,
+          "arquivo": "09.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 77,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/4_c9b4aa2b-b008-4f24-a762-f04f581ffa97.webp?v=1786323755"
+        },
+        {
+          "posicao": 10,
+          "arquivo": "10.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 91,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/6_50b60864-11f9-420f-ab9e-c7e0ca19347d.webp?v=1786323755"
+        },
+        {
+          "posicao": 11,
+          "arquivo": "11.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 93,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/1_0ceb1543-049e-452e-90e2-1c2586894dbd.webp?v=1786323755"
+        },
+        {
+          "posicao": 12,
+          "arquivo": "12.webp",
+          "de": "classic-elegance-table-lamp",
+          "largura": 800,
+          "altura": 800,
+          "proporcao": "1:1",
+          "kb": 85,
+          "url_original": "https://cdn.shopify.com/s/files/1/0763/9534/8310/files/3_2b229629-2e39-4eae-89eb-5e5e8d222c38.webp?v=1786323755"
+        }
+      ]
+    },
+    {
+      "loja": "wooj.design",
+      "produto": "Cordless Mini Allium Lamp",
+      "handle": "cordless-mini-allium-lamp",
+      "origem": "anunciado",
+      "url": "https://wooj.design/products/cordless-mini-allium-lamp",
+      "preco": 140,
+      "variantes": 4,
+      "imagens_na_pdp": 12,
+      "baixadas": 12,
+      "pdps": [
+        {
+          "handle": "cordless-mini-allium-lamp",
+          "origem": "anunciado",
+          "produto": "Cordless Mini Allium Lamp",
+          "url": "https://wooj.design/products/cordless-mini-allium-lamp",
+          "preco": 140,
+          "variantes": 4,
+          "imagens_na_pdp": 12,
+          "baixadas": 12
+        }
+      ],
+      "imagens": [
+        {
+          "posicao": 1,
+          "arquivo": "01.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 84,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/CordlessMiniAlliumSiloClear.jpg?v=1775752745"
+        },
+        {
+          "posicao": 2,
+          "arquivo": "02.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 367,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/minialliumclear3.jpg?v=1775752745"
+        },
+        {
+          "posicao": 3,
+          "arquivo": "03.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 168,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/CordlessMiniAlliumSiloAmber.jpg?v=1775752745"
+        },
+        {
+          "posicao": 4,
+          "arquivo": "04.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 274,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/minialliumamber3.jpg?v=1775752745"
+        },
+        {
+          "posicao": 5,
+          "arquivo": "05.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 161,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/CordlessMiniAlliumSiloSmoke.jpg?v=1775752745"
+        },
+        {
+          "posicao": 6,
+          "arquivo": "06.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 458,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/minialliumsmoke5.jpg?v=1775752745"
+        },
+        {
+          "posicao": 7,
+          "arquivo": "07.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 150,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/CRL-MNAL-GR5-PRon.jpg?v=1775752690"
+        },
+        {
+          "posicao": 8,
+          "arquivo": "08.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 393,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/CordlessMiniAlliumOliveOilLifestyle1.jpg?v=1775752690"
+        },
+        {
+          "posicao": 9,
+          "arquivo": "09.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 384,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/OliveOilLifestyle1.jpg?v=1776716635"
+        },
+        {
+          "posicao": 10,
+          "arquivo": "10.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 409,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/OliveOilLifestyle2_728621d1-6b0f-46a1-963c-04695c9feba4.jpg?v=1776716635"
+        },
+        {
+          "posicao": 11,
+          "arquivo": "11.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 131,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/CRL-MNAL-GR5-PRoff.jpg?v=1774290681"
+        },
+        {
+          "posicao": 12,
+          "arquivo": "12.jpg",
+          "de": "cordless-mini-allium-lamp",
+          "largura": 2048,
+          "altura": 2048,
+          "proporcao": "1:1",
+          "kb": 124,
+          "url_original": "https://cdn.shopify.com/s/files/1/0268/8948/6394/files/MiniAlliumDimensions.jpg?v=1775752690"
+        }
+      ]
+    }
+  ],
+  "falhas": []
+}
